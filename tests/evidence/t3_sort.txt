@@ -1,0 +1,50 @@
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Asset IDs in ascending order: 104 114 205 216 327 438 549 650 761 872 
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: 
+ASSET REPORT (name, then ID)
+ID: 872 | Name: Closed Bay Bin | Location: G | Status: Needs Service
+ID: 438 | Name: Collection Bin 3 | Location: D | Status: Needs Service
+ID: 549 | Name: Collection Bin 4 | Location: E | Status: Needs Service
+ID: 205 | Name: Compactor 1 | Location: A | Status: Operational
+ID: 216 | Name: Compactor 2 | Location: C | Status: Operational
+ID: 761 | Name: Compactor 3 | Location: D | Status: Operational
+ID: 104 | Name: Market Bin 1 | Location: B | Status: Needs Service
+ID: 114 | Name: Market Bin 2 | Location: B | Status: Needs Service
+ID: 327 | Name: Transfer Scale 1 | Location: C | Status: Operational
+ID: 650 | Name: Transfer Scale 2 | Location: F | Status: Operational
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Program closed.

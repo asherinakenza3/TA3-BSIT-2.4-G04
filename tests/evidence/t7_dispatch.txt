@@ -1,0 +1,42 @@
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Dispatched request 2001 via A -> B. Asset status updated to Service Dispatched.
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Asset ID: BST: Found
+Hash table: Found
+Both indexes return the same asset record.
+ID: 104 | Name: Market Bin 1 | Location: B | Status: Service Dispatched
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Program closed.

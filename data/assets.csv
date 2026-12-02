@@ -1,0 +1,11 @@
+id,name,location,status
+104,Market Bin 1,B,Needs Service
+114,Market Bin 2,B,Needs Service
+205,Compactor 1,A,Operational
+216,Compactor 2,C,Operational
+327,Transfer Scale 1,C,Operational
+438,Collection Bin 3,D,Needs Service
+549,Collection Bin 4,E,Needs Service
+650,Transfer Scale 2,F,Operational
+761,Compactor 3,D,Operational
+872,Closed Bay Bin,G,Needs Service

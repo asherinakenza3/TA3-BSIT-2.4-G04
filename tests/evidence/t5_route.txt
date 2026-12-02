@@ -1,0 +1,27 @@
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Next request: 2998 for asset 650
+Shortest route: A -> D -> E -> F | Road links: 3
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Program closed.

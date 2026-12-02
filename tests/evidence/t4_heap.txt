@@ -1,0 +1,32 @@
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Pending requests (dispatch order):
+Request 2001 | Asset 104 | Urgency 5 | Arrival 1
+Request 2002 | Asset 114 | Urgency 5 | Arrival 2
+Request 2006 | Asset 872 | Urgency 5 | Arrival 6
+Request 2005 | Asset 438 | Urgency 3 | Arrival 5
+Request 2003 | Asset 205 | Urgency 2 | Arrival 3
+Request 2004 | Asset 216 | Urgency 2 | Arrival 4
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Program closed.

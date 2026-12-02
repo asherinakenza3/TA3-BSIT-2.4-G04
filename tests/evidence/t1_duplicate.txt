@@ -1,0 +1,26 @@
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Asset ID: Duplicate asset ID. No changes made.
+
+=== SMART CITY: WASTE COLLECTION EQUIPMENT ===
+1. Asset entry
+2. Lookup
+3. Ordered listing
+4. Request entry
+5. Queue preview
+6. Route preview
+7. Dispatch
+8. Sorted report
+9. Hash collision demo
+10. Exit
+Select: Program closed.
