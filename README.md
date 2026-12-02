@@ -3,6 +3,11 @@
 **Project:** Smart City Infrastructure and Resource Management System  
 **Scenario:** Waste Collection Equipment  
 **Section:** BSIT 2.4
+**Members:** Cadauan, Anthony C
+Maguigad, William A.
+Madriaga, Jared Jake R.
+Artista, Ashanti P.
+Protacio Santino Adelrey R
 
 ## Requirements
 - C++17 compiler (GCC or compatible)
